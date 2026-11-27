@@ -1,7 +1,7 @@
 {
 	"manifest_version": 2,
 	"default_locale": "en",
-	"name": "CCR 5etools",
+	"name": "CCR5etools",
 	"short_name": "CCR5etools",
 	"description": "A suite of browser-based tools for 5th Edition  Dungeons & Dragons players and Dungeon Masters using CCR Home Rules.",
 	"icons": [
