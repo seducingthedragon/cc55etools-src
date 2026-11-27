@@ -4803,16 +4803,23 @@
 								"{@b Placement Recommendations:} Head, Face, or Back of Hands",
 								"{@b Required Ink:} {@item Enchanted Ink|AU}, {@item Metal-Lic Ink|AU}, and 1 additional Enchanted Ink type of your choice.",
 								"{@b Recommended Iconography:} Gears, Tools, Schematics",
-								"{@b Additional Resources:} 1 Magic Item Plan"
+								"{@b Additional Resources:} Gems and Tools"
 							]
 						}
 					]
 				},
 				{
 					"type": "entries",
-					"name": "Replicate Magic Item",
+					"name": "Tool Proficiency: For Anyone with this Tattoo",
 					"entries": [
-						"When you get this tattoo, you infuse the essence of a Magic Item Plan within it. This plan does not count towards your Plans Known total and you cannot replace the plan once the tattooing has begun. You can create the item once without expending a use dictated your Replicate Magic Item feature.",
+						"With this tattoo, you gain 1 Tool Proficiency of your choice from one of the following: {@item Tinker's Tools|XPHB} or {@item Thieves' Tools|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Artificers Only: Replicate Magic Item",
+					"entries": [
+						"When you get this tattoo, you infuse the essence of a {@classFeature Replicate Magic Item|Artificer|EFA|2||Magic Item Plan} within it. This plan does not count towards your Plans Known total and you cannot replace the plan once the tattooing has begun. You can create the item once without expending a use dictated your Replicate Magic Item feature.",
 						"Once you create this item, you must finish a {@variantrule Long Rest|XPHB} before you craft it in this way again."
 					]
 				}
@@ -85159,21 +85166,23 @@
 								"{@b Placement Recommendations:} Face, Hands, Chest",
 								"{@b Required Ink:} {@item Enchanted Ink|AU}, {@item Invisible Ink|AU}, and 1 additional Enchanted Ink of your choice",
 								"{@b Recommended Iconography:} Icon representing your Patron, Contract, Symbol of your Bargain",
-								"{@b Additional Resources:} RESOURCEFORBENIES"
+								"{@b Additional Resources:} An Item representing your Pact"
 							]
 						}
 					]
 				},
 				{
 					"type": "entries",
-					"name": ": For Anyone with this Tattoo",
-					"entries": []
+					"name": "Otherworldly Protection: For Anyone with this Tattoo",
+					"entries": [
+						"If you fail a {@variantrule Saving Throw|XPHB} against a spell effect, you can use your {@variantrule Reaction|XPHB} to automatically succeed, as the tattoo itself takes over and responds on your behalf. Once you use this benefit, you cannot do so again until the following dawn."
+					]
 				},
 				{
 					"type": "entries",
-					"name": "Warlocks Only: BENNIESNAME",
+					"name": "Warlocks Only: Quick Cunning",
 					"entries": [
-						"BENEFITSINFORMATION",
+						"With this benefit, you can use your {@classFeature Magical Cunning|Warlock|XPHB|2} feature without expending its use. Additionally, when you use your tattoo as the source of that feature, the duration of the esoteric rite is reduced from 1 minute to a {@action Magic|XPHB|Magic Action}, granting the same benefits.",
 						"Once you use this benefit, you must finish a {@variantrule Long Rest|XPHB} before you can use it again."
 					]
 				}
@@ -87244,22 +87253,26 @@
 								"{@b Placement Recommendations:} Face, Hands",
 								"{@b Required Ink:} {@item Enchanted Ink|AU}, {@item Stardust Ink|AU}, and 1 additional Enchanted Ink Type of your choice",
 								"{@b Recommended Iconography:} Spellbook, Arcane Foci, Runes",
-								"{@b Additional Resources:} RESOURCEFORBENIES"
+								"{@b Additional Resources:} Magical Gemstones, pages from a Spellbook, or other unique arcane focus"
 							]
 						}
 					]
 				},
 				{
 					"type": "entries",
-					"name": ": For Anyone with this Tattoo",
-					"entries": []
+					"name": "Arcane Mark: For Anyone with this Tattoo",
+					"entries": [
+						"As a {@action Magic|XPHB|Magic Action}, you can activate this tattoo for 1 minute, granting you the ability to see all creatures that are either diguised both physically and magically, {@condition Hidden|XPHB}, or {@condition Invisible|XPHB} within 30 feet of you. These creatures are highlighted with an aura that matches the visual aesthetic of this tattoo. Because you can see them, any benefits they gain from their specific ruse is lost regarding you.",
+						"While this effect is active, you can use your {@variantrule Bonus Action|XPHB} to expand this knowledge to your allies. All effected cratures of your choice must make a {@dc 13} Dexterity {@variantrule Saving Throw|XPHB} as you force the aura that only you see to become visible to everyone. On a failed save, everyone can see the aura you see until the start of your next turn.",
+						"Once you activate this tattoo, you cannot do so again until the following dawn."
+					]
 				},
 				{
 					"type": "entries",
-					"name": "Wizards Only: BENNIESNAME",
+					"name": "Wizards Only: Arcane Recovery",
 					"entries": [
-						"BENEFITSINFORMATION",
-						"Once you use this benefit, you must finish a {@variantrule Long Rest|XPHB} before you can use it again."
+						"You can use your {@classFeature Arcane Recovery|Wizard|XPHB|1} feature without expending its use. When you do so, you can only regain 1 spell slot, following all other rules regarding the feature's benefits.",
+						"Once you use {@classFeature Arcane Recovery|Wizard|XPHB|1} in this altered way, you must finish a {@variantrule Long Rest|XPHB} before you can do so again."
 					]
 				}
 			]
