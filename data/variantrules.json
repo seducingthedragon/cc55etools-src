@@ -6682,39 +6682,39 @@
 							"type": "entries",
 							"name": "Benefits of the Rest",
 							"entries": [
-								"To start a Long Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}. When you finish the rest, you gain the following benefits:"
-							]
-						},
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
+								"To start a Long Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}. When you finish the rest, you gain the following benefits:",
 								{
-									"type": "item",
-									"name": "Regain All HP",
-									"entries": [
-										"You regain all lost {@variantrule Hit Points|XPHB} and all spent {@variantrule Hit Point Dice|XPHB}. If your Hit Point maximum was reduced, it returns to normal."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Ability Scores Restored",
-									"entries": [
-										"If any of your ability scores were reduced, they return to normal."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Exhaustion Reduced",
-									"entries": [
-										"If you have the {@condition Exhaustion|XPHB} condition, its level decreases by 1."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Special Feature",
-									"entries": [
-										"Some features are recharged by a Long Rest. If you have such a feature, it recharges in the way specified in its description."
+									"type": "list",
+									"style": "list-hang-notitle",
+									"items": [
+										{
+											"type": "item",
+											"name": "Regain All HP",
+											"entries": [
+												"You regain all lost {@variantrule Hit Points|XPHB} and all spent {@variantrule Hit Point Dice|XPHB}. If your Hit Point maximum was reduced, it returns to normal."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Ability Scores Restored",
+											"entries": [
+												"If any of your ability scores were reduced, they return to normal."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Exhaustion Reduced",
+											"entries": [
+												"If you have the {@condition Exhaustion|XPHB} condition, its level decreases by 1."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Special Feature",
+											"entries": [
+												"Some features are recharged by a Long Rest. If you have such a feature, it recharges in the way specified in its description."
+											]
+										}
 									]
 								}
 							]
@@ -6726,22 +6726,22 @@
 									"type": "entries",
 									"name": "Interrupting the Rest",
 									"entries": [
-										"A Long Rest is stopped by the following interruptions:"
+										"A Long Rest is stopped by the following interruptions:",
+										{
+											"type": "list",
+											"items": [
+												"Rolling {@variantrule Initiative|XPHB}",
+												"Casting a spell other than a cantrip",
+												"Taking any damage.",
+												"1 hour of walking or other physical exertion."
+											]
+										},
+										"If you rested at least 1 hour before the interruption you gain the benefits of a {@variantrule Short Rest|XPHB}.",
+										"You can resume a Long Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish."
 									]
 								}
 							]
-						},
-						{
-							"type": "list",
-							"items": [
-								"Rolling {@variantrule Initiative|XPHB}",
-								"Casting a spell other than a cantrip",
-								"Taking any damage.",
-								"1 hour of walking or other physical exertion."
-							]
-						},
-						"If you rested at least 1 hour before the interruption you gain the benefits of a {@variantrule Short Rest|XPHB}.",
-						"You can resume a Long Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish."
+						}
 					]
 				}
 			]
@@ -11975,7 +11975,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A Short Rest is a short period of downtime, during which a creature does nothing more strenuous than reading, talking, eating, or standing watch. The duration of a short rest can vary and is at the DM's discretion, typically averaging 1 hour. To start a Short Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}.",
+				"A Short Rest is a short period of downtime, during which a creature does nothing more strenuous than reading, talking, eating, or standing watch. The duration of a short rest can vary and is at the DM's discretion, ranging from 10 minutes to 1 hour. To start a Short Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}.",
 				{
 					"type": "entries",
 					"entries": [
@@ -11983,30 +11983,26 @@
 							"type": "entries",
 							"name": "Benefits of the Rest",
 							"entries": [
-								"When you finish the rest, you gain the following benefits:"
-							]
-						}
-					]
-				},
-				{
-					"type": "entries",
-					"entries": [
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
+								"When you finish the rest, you gain the following benefits:",
 								{
-									"type": "item",
-									"name": "Spend Hit Point Dice",
-									"entries": [
-										"You can spend one or more of your {@variantrule Hit Point Dice|XPHB} to regain {@variantrule Hit Points|XPHB}. For each {@variantrule Hit Point Dice|XPHB|Hit Point Die} you spend in this way, roll the die and add your Constitution modifier to it. You regain {@variantrule Hit Points|XPHB} equal to the total (minimum of 1 Hit Point). You can decide to spend an additional {@variantrule Hit Point Dice|XPHB|Hit Point Die} after each roll."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Special Feature",
-									"entries": [
-										"Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description."
+									"type": "list",
+									"style": "list-hang-notitle",
+									"items": [
+										{
+											"type": "item",
+											"name": "Spend Hit Point Dice",
+											"entries": [
+												"You can spend one or more of your {@variantrule Hit Point Dice|XPHB} to regain {@variantrule Hit Points|XPHB}. For each {@variantrule Hit Point Dice|XPHB|Hit Point Die} you spend in this way, roll the die and add your Constitution modifier to it. You regain {@variantrule Hit Points|XPHB} equal to the total (minimum of 1 Hit Point). You can decide to spend an additional {@variantrule Hit Point Dice|XPHB|Hit Point Die} after each roll.",
+												"Additionally, a DM may limit the amount of {@variantrule Hit Point Dice|XPHB} rolled based on the duration of the Short Rest."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Special Feature",
+											"entries": [
+												"Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description."
+											]
+										}
 									]
 								}
 							]
@@ -12020,20 +12016,20 @@
 							"type": "entries",
 							"name": "Interrupting the Rest",
 							"entries": [
-								"A Short Rest is stopped by the following interruptions:"
+								"A Short Rest is stopped by the following interruptions:",
+								{
+									"type": "list",
+									"items": [
+										"Rolling {@variantrule Initiative|XPHB}",
+										"Casting a spell other than a cantrip",
+										"Taking any damage"
+									]
+								},
+								"An interrupted Short Rest confers no benefits."
 							]
 						}
 					]
-				},
-				{
-					"type": "list",
-					"items": [
-						"Rolling {@variantrule Initiative|XPHB}",
-						"Casting a spell other than a cantrip",
-						"Taking any damage"
-					]
-				},
-				"An interrupted Short Rest confers no benefits."
+				}
 			]
 		},
 		{
