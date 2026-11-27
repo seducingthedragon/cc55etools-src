@@ -9691,12 +9691,12 @@ if (!globalThis.IS_VTT && typeof window !== "undefined") {
 		window.addEventListener("load", () => {
 			let isPadded = false;
 			[
-				"div-gpt-ad-5etools35927", // main banner
-				"div-gpt-ad-5etools35930", // side banner
-				"div-gpt-ad-5etools35928", // sidebar top
-				"div-gpt-ad-5etools35929", // sidebar bottom
-				"div-gpt-ad-5etools36159", // bottom floater
-				"div-gpt-ad-5etools36834", // mobile middle
+				// "div-gpt-ad-5etools35927", // main banner
+				// "div-gpt-ad-5etools35930", // side banner
+				// "div-gpt-ad-5etools35928", // sidebar top
+				// "div-gpt-ad-5etools35929", // sidebar bottom
+				// "div-gpt-ad-5etools36159", // bottom floater
+				// "div-gpt-ad-5etools36834", // mobile middle
 			].forEach(id => {
 				const iv = setInterval(() => {
 					const wrp = veEs(`#${id}`);
