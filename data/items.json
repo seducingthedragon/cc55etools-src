@@ -51583,16 +51583,24 @@
 								"{@b Placement Recommendations:} Head, Face, Arms, Chest",
 								"{@b Required Ink:} {@item Enchanted Ink|AU}, {@item Glowing Ink|AU}, and {@item Metal-Lic Ink|AU}",
 								"{@b Recommended Iconography:} Shield, Holy Symbol, Icon Representing Oath",
-								"{@b Additional Resources:} RESOURCEFORBENIES"
+								"{@b Additional Resources:} An item representing their Oath"
 							]
 						}
 					]
 				},
 				{
 					"type": "entries",
+					"name": "Melt: For Anyone with this Tattoo",
+					"entries": [
+						"As a {@action Magic|XPHB} action, you can speak the tattoo's command word to focus the tattoo's stored energy into a beam of light that shoots out in a {@variantrule Line [Area of Effect]|XPHB|Line} that is 10 feet wide and 60 feet long. Each creature in that line must make a {@dc 13} Dexterity {@variantrule Saving Throw|XPHB}, taking {@damage 2d8} Radiant damage on a failed save, or half as much damage on a successful one.",
+						"Once you deal damage with this feature, you cannot do so again until the following dawn."
+					]
+				},
+				{
+					"type": "entries",
 					"name": "Paladins Only: Lay On Hands Reserves",
 					"entries": [
-						"When you expend all of your healing through {@classFeature Lay on Hands|Paladin|XPHB|1}, with this tattoo, you can use it one more time to heal up to 5 {@variantrule Hit Points|XPHB}.",
+						"When you expend all of your healing through {@classFeature Lay on Hands|Paladin|XPHB|1}, with this tattoo, you can use it one more time to heal up to 5 {@variantrule Hit Points|XPHB}. Additionally, you can heal up to 5 {@variantrule Hit Points|XPHB} without using any from your {@classFeature Lay on Hands|Paladin|XPHB|1} healing pool.",
 						"Once you heal in this way, you must finish a {@variantrule Long Rest|XPHB} before you can do so again."
 					]
 				}
@@ -63305,7 +63313,7 @@
 				"CT2|AU"
 			],
 			"reqAttune": "if not a Rogue",
-			"recharge": "restLong",
+			"recharge": "restShort",
 			"rechargeAmount": 1,
 			"charges": 1,
 			"tattoo": true,
@@ -63329,22 +63337,26 @@
 								"{@b Placement Recommendations:} Face, Hands",
 								"{@b Required Ink:} {@item Enchanted Ink|AU} and at least 2 different Enchanted Ink Types of your Choice",
 								"{@b Recommended Iconography:} Daggers, Mask, Lock Picks",
-								"{@b Additional Resources:} RESOURCEFORBENIES"
+								"{@b Additional Resources:} Your Essence materialized"
 							]
 						}
 					]
 				},
 				{
 					"type": "entries",
-					"name": ": For Anyone with this Tattoo",
-					"entries": []
+					"name": "Inky Me: For Anyone with this Tattoo",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you can speak the tattoo's command word to cause it to lift from your skin and reform as an inky doppelganger of you in an adjacent, unoccupied space. The doppelganger mimics your movements and stays by your side for 1 minute. When you target a creature with an attack while the doppelganger is summoned, the creature is unable to discern that the inky doppelganger can do no real harm and you gain {@variantrule Advantage|XPHB} on the attack roll. ",
+						"After a minute has passed, it is magically siphoned back onto your skin. Its {@variantrule Armor Class|XPHB|AC} is half of yours (round down) and on a hit, it will immediately return. Any damage you take from an {@variantrule Area of Effect|XPHB} effect does not mechanically impact your doppelganger.",
+						"Once this doppelganger is summoned, it cannot be summoned again until an hour has passed."
+					]
 				},
 				{
 					"type": "entries",
-					"name": "Rogues Only: BENNIESNAME",
+					"name": "Rogues Only: Still Sneaky",
 					"entries": [
-						"BENEFITSINFORMATION",
-						"Once you use this benefit, you must finish a {@variantrule Long Rest|XPHB} before you can use it again."
+						"On a turn if you do not meet the requirements to use {@classFeature Sneak Attack|Rogue|XPHB|1}, even though you are using the correct weapons, you can grant yourself access to its benefits. This cannot be used on a second attack if you already used {@classFeature Sneak Attack|Rogue|XPHB|1}.",
+						"Once you use this benefit, you must finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB} before you can use it again."
 					]
 				}
 			]
@@ -69454,25 +69466,33 @@
 								"{@b Placement Recommendations:} Face, Hands",
 								"{@b Required Ink:} {@item Enchanted Ink|AU}, {@item Glowing Ink|AU}, and at least {@item Prismatic Ink|AU}",
 								"{@b Recommended Iconography:} Magical Aura, Imagery representing Magical Origins",
-								"{@b Additional Resources:} RESOURCEFORBENIES"
+								"{@b Additional Resources:} An Item representing Magical Energy"
 							]
 						}
 					]
 				},
 				{
 					"type": "entries",
-					"name": ": For Anyone with this Tattoo",
-					"entries": []
+					"name": "Sorcerous Burst: For Anyone with this Tattoo",
+					"entries": [
+						"You gain the {@spell Sorcerous Burst|XPHB} cantrip. Your Spellcasting Ability is Intelligence, Wisdom, or Charisma, your choice. If you already have {@spell Sorcerous Burst|XPHB}, you can choose another {@filter Cantrip|spells|level=0|class=sorcerer} from the Sorcerer's Class. Additionally. you can choose to cast the spell {@optfeature Subtle Spell|XPHB|Subtly}, meaning without any components, or {@optfeature Quickened Spell|XPHB|Quickly}, meaning, as a {@variantrule Bonus Action|XPHB} instead of an an {@variantrule Action|XPHB}.",
+						"Once your cast the spell using either of the above alterations, you cannot alter the spell again until dawn."
+					]
 				},
 				{
 					"type": "entries",
-					"name": "Sorcerers Only: BENNIESNAME",
+					"name": "Sorcerers Only: Regaining Innate Sorcery",
 					"entries": [
-						"BENEFITSINFORMATION",
+						"When you take a {@variantrule Short Rest|XPHB}, you can regain 1 expended use of your {@classFeature Innate Sorcery|Sorcerer|XPHB|1} feature. ",
 						"Once you use this benefit, you must finish a {@variantrule Long Rest|XPHB} before you can use it again."
 					]
 				}
-			]
+			],
+			"attachedSpells": {
+				"will": [
+					"sorcerous burst|xphb"
+				]
+			}
 		},
 		{
 			"name": "Sorcerous Spyglass",
