@@ -10,23 +10,13 @@
 <div class="viewport-wrapper">
 	{{> "navbar" }}
 
-	<div class="container">
-		<!--GITHUB_DISCLAIMER-->
-		<!--	<div class="alert alert-warning">-->
-		<!--		<p><strong>Discord update:</strong> A recent bot-hijack resulted in many accounts being banned from our Discord server, along with a general server reset. Besides bans, no user accounts were affected, and the server has largely been restored to its former state. <a class="alert-link" href="https://discord.gg/5etools" target="_blank" rel="noopener noreferrer">You can rejoin here.</a></p>-->
-		<!--	</div>-->
-	</div>
-
-	{{> "adLhsScrollingPage" }}
-	{{> "adRhsScrollingPage" }}
-
 	<div class="home__stripe">
 		<div class="home__split ve-relative">
 			<div class="home__stripe-header ve-text-right home__h-player"><div class="ve-w-100 ve-text-left ve-mobile-sm__text-center">Players</div></div>
 			<div class="ve-flex ve-flex-wrap ve-relative home__split-spaced home__split-spaced--gutter home__split-spaced--no-header home__wrp-buttons">
 				<a class="home__btn-page ve-btn ve-btn-default ve-mr-3 home__btn-player" href="races.html">
 					<div class="fal fa-users home__icn-page"></div>
-					<h4 class="ve-text-center home__lbl-page">Species</h4>
+					<h4 class="ve-text-center home__lbl-page">Species<br>or Lineage</h4>
 				</a>
 				<a class="home__btn-page ve-btn ve-btn-default ve-mr-3 home__btn-player" href="classes.html" title="Quickly browse the official classes, and their associated subclasses.
 	Unearthed Arcana content can be accessed by cycling the &quot;All Sources&quot; button.">
@@ -135,8 +125,6 @@
 	</div>
 
 	<main class="container">
-		{{> "adLeaderboard" }}
-
 		<div class="ve-w-100">
 			<div class="ve-mb-2" id="wrp-patreon"></div>
 
@@ -188,8 +176,6 @@
 </div>
 
 <div class="cancer__footer-pad"></div>
-
-{{> "adFooter" }}
 
 {{> "scripts" }}
 
