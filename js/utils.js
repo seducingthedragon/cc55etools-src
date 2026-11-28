@@ -3746,7 +3746,7 @@ globalThis.UrlUtil = class {
 	}
 
 	/**
-	 * All internal URL construction should pass through here, to ensure `static.5etools.com` is used when required.
+	 * All internal URL construction should pass through here, to ensure `static.CCR5etools.com` is used when required.
 	 *
 	 * @param href the link
 	 * @param isBustCache If a cache-busting parameter should always be added.
@@ -9150,7 +9150,7 @@ class BookModeViewBase {
 		if (this._isActive) return;
 		this._isActive = true;
 
-		document.title = `${this._pageTitle} - 5etools`;
+		document.title = `${this._pageTitle} - CCR5etools`;
 		document.body.style.overflow = "hidden";
 		document.body.classList.add("bkmv-active");
 
@@ -9690,13 +9690,13 @@ if (!globalThis.IS_VTT && typeof window !== "undefined") {
 
 		window.addEventListener("load", () => {
 			let isPadded = false;
-			[
-				// "div-gpt-ad-5etools35927", // main banner
-				// "div-gpt-ad-5etools35930", // side banner
-				// "div-gpt-ad-5etools35928", // sidebar top
-				// "div-gpt-ad-5etools35929", // sidebar bottom
-				// "div-gpt-ad-5etools36159", // bottom floater
-				// "div-gpt-ad-5etools36834", // mobile middle
+			/* [
+				"div-gpt-ad-5etools35927", main banner
+				"div-gpt-ad-5etools35930", side banner
+				"div-gpt-ad-5etools35928", sidebar top
+				"div-gpt-ad-5etools35929", sidebar bottom
+				"div-gpt-ad-5etools36159", bottom floater
+				"div-gpt-ad-5etools36834", mobile middle
 			].forEach(id => {
 				const iv = setInterval(() => {
 					const wrp = veEs(`#${id}`);
@@ -9712,7 +9712,7 @@ if (!globalThis.IS_VTT && typeof window !== "undefined") {
 				}, 250);
 
 				ivsCancer.push(iv);
-			});
+			}); */
 
 			const ivPad = setInterval(() => {
 				if (!anyFound) return;

@@ -44,7 +44,7 @@ class Hist {
 				else {
 					this.lastLoadedId = listItem.getId();
 					this._pLoadHash(listItem.getId());
-					document.title = `${listItem.name ? `${listItem.name} - ` : ""}5etools`;
+					document.title = `${listItem.name ? `${listItem.name} - ` : ""}CCR5etools`;
 				}
 			}
 		}
