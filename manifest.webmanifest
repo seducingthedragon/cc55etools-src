@@ -59,9 +59,9 @@
 		}
 	],
 	"start_url": "index.html",
-	"background_color": "#0d0d0d",
+	"background_color": "#00829a",
 	"display": "standalone",
-	"theme_color": "#0d0d0d",
+	"theme_color": "#00829a",
 	"permissions": [
 		"clipboardWrite"
 	]
