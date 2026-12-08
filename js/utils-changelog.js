@@ -1,7 +1,7 @@
 "use strict";
 
 class UtilsChangelog {
-	static _RELEASE_URL = "https://github.com/5etools-mirror-3/5etools-src/releases";
+	static _RELEASE_URL = "https://github.com/seducingthedragon/cc55etools-src/releases";
 
 	static renderChangelog (changelog, wrp) {
 		let lastMajorVersion = 0;
