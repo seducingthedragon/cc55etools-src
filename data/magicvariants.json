@@ -3398,7 +3398,7 @@
 						"type": "list",
 						"items": [
 							"You have {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage",
-							"You have {@variantrule Advantage|XPHB} on {@variantrule Saving Throws|XPHB} to avoid the {@condition Petrified|XPHB} condition"
+							"You have {@variantrule Advantage|XPHB} on {@variantrule Saving Throw|XPHB|Saving Throws} to avoid the {@condition Petrified|XPHB} condition"
 						]
 					},
 					"In addition, moving across non-magical difficult terrain does not cost you extra movement and you don't disturb the material as you move through."

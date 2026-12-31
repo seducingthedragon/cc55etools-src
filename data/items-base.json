@@ -6173,7 +6173,7 @@
 							"name": "Skills:",
 							"type": "item",
 							"entries": [
-								"@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Perception|XPHB}"
+								"{@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Perception|XPHB}"
 							]
 						},
 						{
@@ -11955,7 +11955,7 @@
 			"page": 216,
 			"entries": [
 				"{@i Maneuver.} This Mastery property applies only to net-like weapons that have the {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property.",
-				"When you use this weapon's {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property on an attack, you can forgo the condition when you target a Huge or smaller winged creature with a Fly speed. When that creature fails its saving throw, this weapon gets entangled in its wings only and its Fly speed drops to 0 until its freed. The escape DC and Armor class of the weapon increases by 5 due to the lack of accessibility the creature will have with its wings, however this increase is not applied when another creature helps by making the checks themselves. This mastery property still allows for any weapon damage to be applied per the rules of the @itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property."
+				"When you use this weapon's {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property on an attack, you can forgo the condition when you target a Huge or smaller winged creature with a Fly speed. When that creature fails its saving throw, this weapon gets entangled in its wings only and its Fly speed drops to 0 until its freed. The escape DC and Armor class of the weapon increases by 5 due to the lack of accessibility the creature will have with its wings, however this increase is not applied when another creature helps by making the checks themselves. This mastery property still allows for any weapon damage to be applied per the rules of the {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property."
 			]
 		}
 	]
