@@ -132,6 +132,22 @@
 			]
 		},
 		{
+			"name": "Dual Wielding",
+			"source": "XPHB",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "feats/XPHB/Two-Weapon Fighting.webp"
+					},
+					"credit": "Wayne England",
+					"width": 1409,
+					"height": 1440
+				}
+			]
+		},
+		{
 			"name": "Eldritch Adept",
 			"source": "TCE",
 			"images": [
@@ -660,22 +676,6 @@
 					"credit": "Zoltan Boros",
 					"width": 1200,
 					"height": 802
-				}
-			]
-		},
-		{
-			"name": "Two-Weapon Fighting",
-			"source": "XPHB",
-			"images": [
-				{
-					"type": "image",
-					"href": {
-						"type": "internal",
-						"path": "feats/XPHB/Two-Weapon Fighting.webp"
-					},
-					"credit": "Wayne England",
-					"width": 1409,
-					"height": 1440
 				}
 			]
 		},

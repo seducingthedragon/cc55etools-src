@@ -11812,7 +11812,7 @@
 								{
 									"type": "item",
 									"name": "Step 3",
-									"entry": "Make a copy of the {@book Serpent Puzzle Piece handouts|AU|7|Handout: Serpent Puzzle Piece 1}. (You will share these with the other players at certain points during the adventure.)"
+									"entry": "Make a copy of the {@book Serpent Puzzle Piece handouts|AU|8|Handout: Serpent Puzzle Piece 1}. (You will share these with the other players at certain points during the adventure.)"
 								},
 								{
 									"type": "item",
@@ -12243,7 +12243,7 @@
 											"name": "Serpent Puzzle Piece",
 											"id": "358",
 											"entries": [
-												"The body in the center of the corridor clutches a piece of the serpent mosaic in area {@area T11|365|x}. When the characters find this piece, show them the {@book Serpent Puzzle Piece 1 handout|AU|7|Handout: Serpent Puzzle Piece 1}."
+												"The body in the center of the corridor clutches a piece of the serpent mosaic in area {@area T11|365|x}. When the characters find this piece, show them the {@book Serpent Puzzle Piece 1 handout|AU|8|Handout: Serpent Puzzle Piece 1}."
 											]
 										}
 									]
@@ -12308,7 +12308,7 @@
 											"name": "Serpent Puzzle Piece",
 											"id": "360",
 											"entries": [
-												"Next to the body is a piece of the serpent mosaic in area T11. When the characters find this piece, show them the {@book Serpent Puzzle Piece 2 handout|AU|7|Handout: Serpent Puzzle Piece 2}."
+												"Next to the body is a piece of the serpent mosaic in area T11. When the characters find this piece, show them the {@book Serpent Puzzle Piece 2 handout|AU|8|Handout: Serpent Puzzle Piece 2}."
 											]
 										}
 									]
@@ -12352,7 +12352,7 @@
 											"name": "Serpent Puzzle Piece",
 											"id": "364",
 											"entries": [
-												"The severed hand holds a piece of the serpent mosaic in area T11. When the characters find this piece, show them the {@book Serpent Puzzle Piece 3 handout|AU|7|Handout: Serpent Puzzle Piece 3}."
+												"The severed hand holds a piece of the serpent mosaic in area T11. When the characters find this piece, show them the {@book Serpent Puzzle Piece 3 handout|AU|8|Handout: Serpent Puzzle Piece 3}."
 											]
 										}
 									]

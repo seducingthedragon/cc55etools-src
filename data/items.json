@@ -60014,7 +60014,7 @@
 						"The ring has 5 charges and regains {@dice 1d4 + 1} expended charges daily at dawn. While wearing the ring, you can cast a spell from it. A spell cast from the ring has a save DC of 18. Choose the spell from the following list:",
 						{
 							"type": "list",
-							"item": [
+							"items": [
 								"{@spell Create or Destroy Water|XPHB} (1 charge)",
 								"{@spell Ice Storm|XPHB} (2 charges)",
 								"{@spell Tsunami|XPHB} (5 charges)",

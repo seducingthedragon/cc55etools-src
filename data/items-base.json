@@ -3761,7 +3761,7 @@
 			"dmg2": "1d4 Bludgeoning",
 			"spear": true,
 			"weapon": true,
-			"ammoType": "sling bullets|xphb",
+			"ammoType": "sling bullet|xphb",
 			"entries": [
 				{
 					"type": "entries",
@@ -7587,8 +7587,7 @@
 			"dmgType": "B",
 			"weapon": true,
 			"ammoType": "sling bullet|xphb",
-			"hasFluff": true,
-			"hasFluffImages": true
+			"hasFluff": true
 		},
 		{
 			"name": "Smith's Tools",
