@@ -1060,7 +1060,7 @@
 											"type": "entries",
 											"name": "Does the Archery feat work with a Melee weapon that you throw?",
 											"entries": [
-												"No, the {@feat Archery|XPHB} feat benefits only attack rolls you make with Ranged weapons. The {@feat Thrown Weapon Fighting|XPHB} feat benefits ranged attack rolls made with Melee weapons with the {@itemProperty T|XPHB|Thrown} property."
+												"No, the {@feat Archery|XPHB} feat benefits only attack rolls you make with Ranged weapons. The {@feat Hurler|XPHB} feat benefits ranged attack rolls made with Melee weapons with the {@itemProperty T|XPHB|Thrown} property."
 											],
 											"id": "085"
 										}
@@ -1125,7 +1125,7 @@
 											"type": "entries",
 											"name": "Can my character wield two Heavy weapons if they have the Dual Wielder feat?",
 											"entries": [
-												"The {@feat Dual Wielder|XPHB} feat allows you to simultaneously draw two weapons that lack the {@itemProperty 2H|XPHB|Two-Handed} property. All {@itemProperty H|XPHB|Heavy} weapons in the {@book Player's Handbook|XPHB} have the {@itemProperty 2H|XPHB|Two-Handed} property, so they don't benefit from this feat. (However, if we were to create a {@itemProperty H|XPHB|Heavy} weapon that lacks the {@itemProperty 2H|XPHB|Two-Handed} property in the future, that weapon could be used with this feat!)"
+												"The {@feat Dual Wielding|XPHB} feat allows you to simultaneously draw two weapons that lack the {@itemProperty 2H|XPHB|Two-Handed} property. All {@itemProperty H|XPHB|Heavy} weapons in the {@book Player's Handbook|XPHB} have the {@itemProperty 2H|XPHB|Two-Handed} property, so they don't benefit from this feat. (However, if we were to create a {@itemProperty H|XPHB|Heavy} weapon that lacks the {@itemProperty 2H|XPHB|Two-Handed} property in the future, that weapon could be used with this feat!)"
 											],
 											"id": "08e"
 										}
@@ -1146,7 +1146,7 @@
 											"type": "entries",
 											"name": "Is the Dueling feat intended to support using a Shield?",
 											"entries": [
-												"Yes. A character with the {@feat Dueling|XPHB} feat can equip a {@item Shield|XPHB} or hold a {@variantrule Spellcasting Focus|XPHB} or another object that isn't a weapon in their other hand."
+												"Yes. A character with the {@feat Duelist|XPHB} feat can equip a {@item Shield|XPHB} or hold a {@variantrule Spellcasting Focus|XPHB} or another object that isn't a weapon in their other hand."
 											],
 											"id": "091"
 										}

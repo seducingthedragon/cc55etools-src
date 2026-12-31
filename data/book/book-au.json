@@ -8267,12 +8267,12 @@
 											"Not Consumed Spell Scroll with 1/Day spell casting"
 										],
 										[
-											"{@item School of Magic Tattoos}",
+											"{@item School of Magic Tattoos|AU}",
 											"Follows the {@itemProperty EsT2|AU|Enspelled Tattoo}, however may limit it to 1 or 2.",
 											"Variation of the {@item Enspelled Tattoos|AU}, focusing on the school of magic and granting access to 2 spells instead of 1."
 										],
 										[
-											"{@item Thick Skin Tattoos}",
+											"{@item Thick Skin Tattoos|AU}",
 											"Only One per the {@itemProperty ACT2|AU|Armored Tattoo} Property, however it will all count as one when stacked together",
 											"AC Bonus to Flat AC that can be applied to Natural Armor or Unarmored Defense but NOT to any worn armor. Can wear Armor but only the one that provides the Highest AC will be used."
 										],
@@ -8432,7 +8432,7 @@
 										"{@item Adaman-Tot Tattoo|AU|Adaman-Tot}",
 										"{@item Alter Self Tattoo|AU|Alter Self}",
 										"{@item Bludgeoned Absorbing Tattoo|AU|Bludgeoned Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
-										"{@item Bond of Connection|AU|Bond of Connection}",
+										"{@item Bond of Connection Tattoo|AU|Bond of Connection}",
 										"{@item Charming Tattoo|AU|Charming}",
 										"{@item Chilly Ironed Tattoo|AU|Chilly Ironed}",
 										"All {@item Class Tattoos|AU}",
@@ -8466,7 +8466,7 @@
 										"{@item +1 Thick Skin Tattoo|AU|Thick Skin Tattoo, +1} {@i ({@itemProperty ACT2|AU|Armored Type})}",
 										"{@item +2 Thick Skin Tattoo|AU|Thick Skin Tattoo, +2} {@i ({@itemProperty ACT2|AU|Armored Type})}",
 										"{@item Whistling Message Tattoo|AU|Whistling Message}",
-										"{@item Windry Tattoo|AU|Windy} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Windy Tattoo|AU|Windy} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
 										"{@item Wings of Ink Tattoo|AU|Wings of Ink}"
 									]
 								}

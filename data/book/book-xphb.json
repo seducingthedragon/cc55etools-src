@@ -8904,7 +8904,7 @@
 										"{@item Slingshot|XPHB}",
 										"{@dice 1d6} Bludgeoning",
 										"{@itemProperty A|XPHB|Ammunition} (Range 20/60; Sling Bullet), {@itemProperty LD|XPHB|Loading}, {@itemProperty 2H|XPHB|Two-Handed}",
-										"{@itemMastery Daze}, {@itemMastery Tricks Shot}, {@itemMastery Underdog}",
+										"{@itemMastery Daze}, {@itemMastery Trick Shot}, {@itemMastery Underdog}",
 										"1 lb.",
 										"5 SP"
 									]
@@ -10023,7 +10023,7 @@
 									"page": 216,
 									"id": "670",
 									"entries": [
-										"{@i Maneuver.} As an {@variantrule Action|XPHB}, make a single attack roll with this weapon against a creature. On a hit, it deals normal weapon damage and the target must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency Bonus} and your attack modifier). On a failed save, the target does not add its Dexterity modifier to its {@variantrule Armor Class|XPHB|AC} until the end of your next turn or until it is treated with a DC 10 Wisdom ({@skill Medicine}) check."
+										"{@i Maneuver.} As an {@variantrule Action|XPHB}, make a single attack roll with this weapon against a creature. On a hit, it deals normal weapon damage and the target must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your attack modifier). On a failed save, the target does not add its Dexterity modifier to its {@variantrule Armor Class|XPHB|AC} until the end of your next turn or until it is treated with a DC 10 Wisdom ({@skill Medicine}) check."
 									]
 								},
 								{
@@ -11842,7 +11842,7 @@
 												{
 													"type": "item",
 													"name": "Variants:",
-													"entry": "{@item Bagpipes|XPHB} (30 GP, 6 lb.), {@item Birdpipes|XPHB} ( 5 GP, 1 lb.), {@item Drum|XPHB} (6 GP, 3 lb.), {@item Dulcimer|XPHB} (25 GP, 10 lb.), {@item Flute|XPHB} (2 GP, 1 lb.), {@item Glaur|XPHB} ( 2 GP, 3 lb.), {@item Hand Drum|XPHB} ( 2 GP, 1 lb.), {@item Harp|XPHB} (500 GP, 80 lb.), {@item Horn|XPHB} (3 GP, 2 lb.), {@item Longhorn|XPHB} ( 40 GP, 2 lb.), {@item Lute|XPHB} (35 GP, 2 lb.), {@item Lyre|XPHB} (30 GP, 2 lb.), {@item Mandolin} (25 GP, 2 lb), {@item Pan Flute|XPHB} (12 GP, 2 lb.), {@item Shawm|XPHB} (2 GP, 1 lb.), {@item Songhorn|XPHB} ( 5 SP, 1 lb.), {@item Tantan|XPHB} ( 1 GP, 0.75 lb.), {@item Thelarr|XPHB} ( 1 SP, 0.25 lb.), {@item Tocken|XPHB} ( 5 GP, 1 lb.), {@item Viol|XPHB} (30 GP, 1 lb.), {@item Wargong|XPHB} ( 15 GP, 6 lb.), {@item Zulkoon|XPHB} ( 100 GP, 50 lb.)"
+													"entry": "{@item Bagpipes|XPHB} (30 GP, 6 lb.), {@item Birdpipes|XPHB} ( 5 GP, 1 lb.), {@item Drum|XPHB} (6 GP, 3 lb.), {@item Dulcimer|XPHB} (25 GP, 10 lb.), {@item Flute|XPHB} (2 GP, 1 lb.), {@item Glaur|XPHB} ( 2 GP, 3 lb.), {@item Hand Drum|XPHB} ( 2 GP, 1 lb.), {@item Harp|XPHB} (500 GP, 80 lb.), {@item Horn|XPHB} (3 GP, 2 lb.), {@item Longhorn|XPHB} ( 40 GP, 2 lb.), {@item Lute|XPHB} (35 GP, 2 lb.), {@item Lyre|XPHB} (30 GP, 2 lb.), {@item Mandolin|XPHB} (25 GP, 2 lb), {@item Pan Flute|XPHB} (12 GP, 2 lb.), {@item Shawm|XPHB} (2 GP, 1 lb.), {@item Songhorn|XPHB} ( 5 SP, 1 lb.), {@item Tantan|XPHB} ( 1 GP, 0.75 lb.), {@item Thelarr|XPHB} ( 1 SP, 0.25 lb.), {@item Tocken|XPHB} ( 5 GP, 1 lb.), {@item Viol|XPHB} (30 GP, 1 lb.), {@item Wargong|XPHB} ( 15 GP, 6 lb.), {@item Zulkoon|XPHB} ( 100 GP, 50 lb.)"
 												}
 											]
 										}
@@ -13441,7 +13441,7 @@
 											"type": "entries",
 											"name": "Lasso",
 											"entries": [
-												"If you have proficiency with Improvised Weapons or with {@item Bolas}, you can knot a rope to form a lasso, gaining your proficiency bonus on any {@action Attack|XPHB} roll you make with it in this form. When this is done, the rope becomes a {@itemProperty 2H|XPHB|Two-Handed} {@itemProperty GP|XPHB|Grappling} {@itemProperty T|XPHB|Thrown} weapon, with a normal range of 10 feet and a long-distance range of 40 feet."
+												"If you have proficiency with Improvised Weapons or with {@item Bolas|XPHB}, you can knot a rope to form a lasso, gaining your proficiency bonus on any {@action Attack|XPHB} roll you make with it in this form. When this is done, the rope becomes a {@itemProperty 2H|XPHB|Two-Handed} {@itemProperty GP|XPHB|Grappling} {@itemProperty T|XPHB|Thrown} weapon, with a normal range of 10 feet and a long-distance range of 40 feet."
 											]
 										},
 										{
@@ -20504,7 +20504,7 @@
 								},
 								{
 									"type": "item",
-									"name": "{@item Dagger}",
+									"name": "{@item Dagger|XPHB}",
 									"entry": "{@i A Dagger is an extremely small sword that is may often be considered a knife instead. It has one or two sharpened edges to a point, can easily be concealed, and is a popular weapon to use with {@action Two-Weapon Fighting|XPHB}. There are other types of Daggers, such as the Stiletto, Dirk, Poniard, Combat Knife, and more.}"
 								},
 								{
@@ -20628,7 +20628,7 @@
 								},
 								{
 									"type": "item",
-									"name": "{@item Light Hammer|XPHB|Light} and {@item War Hammer|XPHB|War Hammers}",
+									"name": "{@item Light Hammer|XPHB|Light Hammers} and {@item Warhammer|XPHB|Warhammers}",
 									"entries": [
 										"{@i Light Hammers are small combat hammers but just as deadly to objects as their larger cousins. Light Hammers emerged from laborers using their tools as improvised weapons before these were created for fighting purposes. While one could use a Light Hammer as a tool, there is a higher chance of destroying a nail with this.}",
 										"{@i A Warhammer is like a Maul but with a shorter handle and lighter hammer heads, however it is just as brutal.}"
@@ -20716,7 +20716,7 @@
 								},
 								{
 									"type": "item",
-									"name": "{@item Scythe|XPHB} and {@item Sickle}",
+									"name": "{@item Scythe|XPHB} and {@item Sickle|XPHB}",
 									"entries": [
 										"{@i A Scythe is a harvesting tool that has a polearm like shaft and a large curved blade that appeears to be between a Sickle and a Scimitar. It has become a symbol for a Grim Reaper, a harvester of souls, while also being used to protect the laborers across the lands from those who wish to oppress them.}",
 										"{@i A Sickle looks like a light one-handed Scythe and has a similar history to it as well, with this weapon starting out as an agricultural tool. The curvature varies between slightly curved to almost like a hook.}"
