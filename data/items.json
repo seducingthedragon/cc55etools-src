@@ -307,7 +307,7 @@
 				"Druid"
 			],
 			"entries": [
-				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +1 bonus to attack and damage rolls made with it, and you gain a +1 bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus} for your Druid spells.",
+				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +1 bonus to attack and damage rolls made with it, and you gain a +1 bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus|XPHB} for your Druid spells.",
 				{
 					"type": "entries",
 					"name": "Wild Shape Bonus Temp. HP",
@@ -934,7 +934,7 @@
 				"Druid"
 			],
 			"entries": [
-				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +2 bonus to attack and damage rolls made with it, and you gain a +2 bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus} for your Druid spells.",
+				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +2 bonus to attack and damage rolls made with it, and you gain a +2 bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus|XPHB} for your Druid spells.",
 				{
 					"type": "entries",
 					"name": "Wild Shape Bonus Temp. HP",
@@ -1551,7 +1551,7 @@
 				"Druid"
 			],
 			"entries": [
-				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +3 bonus to attack and damage rolls made with it, and you gain a +3 bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus} for your Druid spells.",
+				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +3 bonus to attack and damage rolls made with it, and you gain a +3 bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus|XPHB} for your Druid spells.",
 				{
 					"type": "entries",
 					"name": "Wild Shape Bonus Temp. HP",
@@ -5241,7 +5241,7 @@
 					"type": "entries",
 					"name": "Sharp Hearing",
 					"entries": [
-						"With this tattoo, you have {@variantrule Advantage|XPHB} on {@variantrule Saving Throws|XPHB} to avoid or end the {@condition Deafened|XPHB} condition. Additionally, when you enter a space that automatically causes the {@condition Deafened|XPHB} condition, such as a space impacted by the {@spell Silence|XPHB} spell, you can make a Constitution {@variantrule Saving Throw|XPHB} against the areas DC. On a save, you are not impacted by the condition as well as any other impairments it causes."
+						"With this tattoo, you have {@variantrule Advantage|XPHB} on {@variantrule Saving Throw|XPHB|Saving Throws} to avoid or end the {@condition Deafened|XPHB} condition. Additionally, when you enter a space that automatically causes the {@condition Deafened|XPHB} condition, such as a space impacted by the {@spell Silence|XPHB} spell, you can make a Constitution {@variantrule Saving Throw|XPHB} against the areas DC. On a save, you are not impacted by the condition as well as any other impairments it causes."
 					]
 				},
 				{
@@ -5298,7 +5298,7 @@
 								"{@b Movement Related.} You ignore Difficult Terrain while in snow, ice, and other slippery smooth surfaces.",
 								"{@b Dash.} You can use your {@variantrule Bonus Action|XPHB} to take the {@action Dash|XPHB} action.",
 								"{@b Grappled Advantage.} You have {@variantrule Advantage|XPHB} on checks and Saving Throws relating to not being {@condition Grappled|XPHB}.",
-								"{@b Bane.} You are {@variantrule Vulnerable|XPHB} to Fire damage."
+								"{@b Bane.} You have {@variantrule Vulnerability|XPHB} to Fire damage."
 							]
 						}
 					]
@@ -10126,7 +10126,7 @@
 			"property": [
 				"ET2|AU"
 			],
-			"detail1": "{@item Ink|AU}",
+			"detail1": "any one {@item Enchanted Inks|AU|Enchanted Ink} of the pairs choice",
 			"detail2": "No additional {@item Enchanted Inks|AU} are required.",
 			"recharge": "restShort",
 			"rechargeAmount": 1,
@@ -36550,7 +36550,7 @@
 					"type": "entries",
 					"name": "Forever Quill - {@item Quill Tattoo|AU}",
 					"entries": [
-						"This tattoo turns your tattooed finger into a {@item Quill of Studiousness|AU}. The color of the tattoo ink determines the color of the quill ink written with.",
+						"This tattoo turns your tattooed finger into a {@item Quill of Studiousness|XDMG}. The color of the tattoo ink determines the color of the quill ink written with.",
 						"When created with {@item Stardust Ink|AU} or {@item Invisible Ink|AU}, you can use a {@action Magic|XPHB} action to touch a single piece of parchment or paper and say a creature's name. Anything you write on this paper with this tattooed quill finger will become {@condition Invisible|XPHB} once the the paper is filled or you confirmed your writing is completed, which ever comes first. Only you and the named creature will be able to see what's written for 24 hours, at which, all of the ink will fade and vanish.",
 						"{@b Without Attunement,} you can only use this benefit once per dawn.",
 						"{@b With Attunement,} this frequency increases to three times per dawn."
@@ -38148,7 +38148,7 @@
 					"type": "entries",
 					"name": "Evolving Tattoo",
 					"entries": [
-						"This tattoo can be upgraded with additions to the tattoo in order to \"evolve\" it into the following tattoo: the {@item Avalanched Tattoo|AU}. This can only be done if you are already {@variantrule Attunement|XPHB|Attuned} to this tattoo, allowing you to mechanically replace this tattoo with the other without losing an additional Attunement spot. Additionally, the time and cost is limited to only the difference between a Rare Magical Tattoo and a Very Rare Magical Tattoo.",
+						"This tattoo can be upgraded with additions to the tattoo in order to \"evolve\" it into the following tattoo: the {@item Avalanche Tattoo|AU}. This can only be done if you are already {@variantrule Attunement|XPHB|Attuned} to this tattoo, allowing you to mechanically replace this tattoo with the other without losing an additional Attunement spot. Additionally, the time and cost is limited to only the difference between a Rare Magical Tattoo and a Very Rare Magical Tattoo.",
 						"If you are not attuned to this tattoo, then you cannot \"evolve\" this tattoo, however the option for cover ups, removal, and others are still available for the full price and full duration of a Very Rare tattoo."
 					]
 				}
@@ -58159,7 +58159,7 @@
 					"type": "entries",
 					"name": "Forever Quill",
 					"entries": [
-						"This tattoo turns your tattooed finger into a {@item Quill of Studiousness|AU}. The color of the tattoo ink determines the color of the quill ink written with. This tattoo can be enhanced with other {@item Enchanted Inks|AU} in order to add aesthetics to the written ink."
+						"This tattoo turns your tattooed finger into a {@item Quill of Studiousness|XDMG}. The color of the tattoo ink determines the color of the quill ink written with. This tattoo can be enhanced with other {@item Enchanted Inks|AU} in order to add aesthetics to the written ink."
 					]
 				},
 				{
@@ -58461,7 +58461,7 @@
 					"type": "entries",
 					"name": "Forever Quill - {@item Quill Tattoo|AU}",
 					"entries": [
-						"This tattoo turns your tattooed finger into a {@item Quill of Studiousness|AU}. The color of the tattoo ink determines the color of the quill ink written with.",
+						"This tattoo turns your tattooed finger into a {@item Quill of Studiousness|XDMG}. The color of the tattoo ink determines the color of the quill ink written with.",
 						"When created with {@item Prismatic Ink|AU}, it allows you to the ability to control the color of the written ink, allowing you to write with any ink color imaginable."
 					]
 				},
@@ -58618,7 +58618,7 @@
 					"type": "entries",
 					"name": "Rangers Only: Quarry Mark",
 					"entries": [
-						"When you hit a target with a weapon, as part of that attack, you can mark the target as your quarry. No concentration is used and the duration lasts for 1 minute. You have {@variantrule Advantage|XPHB} on attack rolls against your quarry and you deal an additional {@dice 1d6} in damage when you deal damage against your quarry. You also have {@variantrule Advantage|XPHB} regarding any skills check against the quarry and {@variantrule Saving Throws|XPHB} forced by the quarry.",
+						"When you hit a target with a weapon, as part of that attack, you can mark the target as your quarry. No concentration is used and the duration lasts for 1 minute. You have {@variantrule Advantage|XPHB} on attack rolls against your quarry and you deal an additional {@dice 1d6} in damage when you deal damage against your quarry. You also have {@variantrule Advantage|XPHB} regarding any skills check against the quarry and {@variantrule Saving Throw|XPHB|Saving Throws} forced by the quarry.",
 						"Once you mark a quarry in this way, you must finish a {@variantrule Long Rest|XPHB} before you can mark another quarry in this way again."
 					]
 				}
@@ -63437,7 +63437,7 @@
 					"type": "entries",
 					"name": "Lasso",
 					"entries": [
-						"If you have proficiency with Improvised Weapons or with {@item Bolas}, you can knot a rope to form a lasso, gaining your proficiency bonus on any {@action Attack|XPHB} roll you make with it in this form. When this is done, the rope becomes a {@itemProperty 2H|XPHB|Two-Handed} {@itemProperty GP|XPHB|Grappling} {@itemProperty T|XPHB|Thrown} weapon, with a normal range of 10 feet and a long-distance range of 40 feet."
+						"If you have proficiency with Improvised Weapons or with {@item Bolas|XPHB}, you can knot a rope to form a lasso, gaining your proficiency bonus on any {@action Attack|XPHB} roll you make with it in this form. When this is done, the rope becomes a {@itemProperty 2H|XPHB|Two-Handed} {@itemProperty GP|XPHB|Grappling} {@itemProperty T|XPHB|Thrown} weapon, with a normal range of 10 feet and a long-distance range of 40 feet."
 					]
 				},
 				{
@@ -66920,7 +66920,7 @@
 					"type": "inset",
 					"name": "Reprinted From",
 					"entries": [
-						"This is a reprinted item of the {@item Shadowfell Branded Tattoo|TCE}."
+						"This is a reprinted item of the {@item Shadowfell Brand Tattoo|TCE}."
 					]
 				},
 				{
@@ -68756,7 +68756,7 @@
 			"rarity": "uncommon",
 			"wondrous": true,
 			"entries": [
-				"As a {@variantrule Magic Action|XPHB}, you can speak a command word to activate this quill. It will sketch whatever you describe, producing an endless supply of ink to do so. It is quick and fairly skilled, but can't compare to a practiced artist."
+				"As a {@action Magic|XPHB|Magic Action}, you can speak a command word to activate this quill. It will sketch whatever you describe, producing an endless supply of ink to do so. It is quick and fairly skilled, but can't compare to a practiced artist."
 			],
 			"lootTables": [
 				"Arcana - Uncommon|XDMG",
@@ -82157,7 +82157,7 @@
 			],
 			"reqAttune": "optional",
 			"detail1": "{@item Invisible Ink|AU}",
-			"detail2": "Additionally, either {@item Prismatic Ink|AU} or {@item Stardust Ink|XPHB} is required.",
+			"detail2": "Additionally, either {@item Prismatic Ink|AU} or {@item Stardust Ink|AU} is required.",
 			"recharge": "dawn",
 			"rechargeAmount": 1,
 			"charges": 1,
@@ -86929,7 +86929,7 @@
 					"type": "entries",
 					"name": "Transmutate Wings",
 					"entries": [
-						"This tattoo allows you to alter the form of your available wings to look different. As a {@action Magic|XPHB|Magic Action}, you transmutate your wings to take a different appearance, lasting 1 hour. Once you do so, you must take a {@variantrule Short|XPHB} or {@variantrule Long Rest|XPHB} before you can alter them again. If you use two or more additional types of {@item Enchanted Inks|AU}, when you take this action, you can choose which form it alters to, however all present wings change in the same way. How they look different is based on the additional Enchanted Ink you use for this tattoo, as described in the Table below.",
+						"This tattoo allows you to alter the form of your available wings to look different. As a {@action Magic|XPHB|Magic Action}, you transmutate your wings to take a different appearance, lasting 1 hour. Once you do so, you must take a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB} before you can alter them again. If you use two or more additional types of {@item Enchanted Inks|AU}, when you take this action, you can choose which form it alters to, however all present wings change in the same way. How they look different is based on the additional Enchanted Ink you use for this tattoo, as described in the Table below.",
 						{
 							"type": "table",
 							"caption": "Transmutation by Ink",
@@ -91356,7 +91356,7 @@
 			"dmg1": "1d4",
 			"dmgType": "S",
 			"entries": [
-				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a specified bonus to attack and damage rolls made with it, and you gain a specified bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus} for your Druid spells.",
+				"This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a specified bonus to attack and damage rolls made with it, and you gain a specified bonus to spell attack rolls and the saving throw DCs of your Druid spells. In addition, you can use the sickle as a {@variantrule Spellcasting Focus|XPHB} for your Druid spells.",
 				{
 					"type": "entries",
 					"name": "Wild Shape Bonus Temp. HP",

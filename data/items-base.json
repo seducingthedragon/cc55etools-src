@@ -6272,7 +6272,7 @@
 					"type": "entries",
 					"name": "Special: Unarmed Attacks",
 					"entries": [
-						"Due to how this weapon is made, you cannot use this weapon to make a {@action Shove [Unarmed Attack]|XPHB|Shove} attack with the hand that is wielding this weapon, unless you have a feat or feature, such as the {@feat Tavern Braweler|XPHB} feat, that allows you to use an {@action Attack|XPHB|Unarmed Strike Attack} and {@action Shove [Unarmed Attack]|XPHB|Shove} attack as part of the same {@action Attack|XPHB|Attack action}."
+						"Due to how this weapon is made, you cannot use this weapon to make a {@action Shove [Unarmed Attack]|XPHB|Shove} attack with the hand that is wielding this weapon, unless you have a feat or feature, such as the {@feat Tavern Brawler|XPHB} feat, that allows you to use an {@action Attack|XPHB|Unarmed Strike Attack} and {@action Shove [Unarmed Attack]|XPHB|Shove} attack as part of the same {@action Attack|XPHB|Attack action}."
 					]
 				}
 			],
@@ -11628,7 +11628,7 @@
 			"source": "XPHB",
 			"page": 216,
 			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, make a single attack roll with this weapon against a creature. On a hit, it deals normal weapon damage and the target must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency Bonus} and your attack modifier). On a failed save, the target does not add its Dexterity modifier to its {@variantrule Armor Class|XPHB|AC} until the end of your next turn or until it is treated with a DC 10 Wisdom ({@skill Medicine}) check."
+				"{@i Maneuver.} As an {@variantrule Action|XPHB}, make a single attack roll with this weapon against a creature. On a hit, it deals normal weapon damage and the target must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your attack modifier). On a failed save, the target does not add its Dexterity modifier to its {@variantrule Armor Class|XPHB|AC} until the end of your next turn or until it is treated with a DC 10 Wisdom ({@skill Medicine}) check."
 			]
 		},
 		{
@@ -11654,7 +11654,7 @@
 			"source": "XPHB",
 			"page": 216,
 			"entries": [
-				"{@i Maneuver.} In order to use this mastery property, you must first hit a creature of your size or smaller with two melee attacks with this weapon. Then, on a subsequent turn, you can use your {@variantrule Action|XPHB} to make another melee weapon attack, wielding this weapon with two-hands. On a hit, the target takes damage and must make a Strength or Dexterity {@variantrule Saving Throw|XPHB} (their choice), against a {@dc 8} plus your {@variantrule Proficiency Bonus} and your attack modifier. On a fail, the weapon is lodged and they are temporarily grappled. Make a Strength ({@skill Athletics|XPHB}) check ({@dc 10}). As part of this maneuver and {@variantrule Action|XPHB}, you throw the target a number of feet equal to your check, rounded down to the nearest 5 foot space."
+				"{@i Maneuver.} In order to use this mastery property, you must first hit a creature of your size or smaller with two melee attacks with this weapon. Then, on a subsequent turn, you can use your {@variantrule Action|XPHB} to make another melee weapon attack, wielding this weapon with two-hands. On a hit, the target takes damage and must make a Strength or Dexterity {@variantrule Saving Throw|XPHB} (their choice), against a {@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your attack modifier. On a fail, the weapon is lodged and they are temporarily grappled. Make a Strength ({@skill Athletics|XPHB}) check ({@dc 10}). As part of this maneuver and {@variantrule Action|XPHB}, you throw the target a number of feet equal to your check, rounded down to the nearest 5 foot space."
 			]
 		},
 		{
@@ -11724,7 +11724,7 @@
 			"source": "XPHB",
 			"page": 216,
 			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make one ranged weapon attack targeting a creature 20 feet away from you. On a hit, you deal damage and the axe gets lodged into your target. You force the target to make a Strength {@variantrule Saving Throw}, ({@dc 8} plus your {@variantrule Proficiency Bonus and Attack modifier}), or the target is dragged 10 feet closer to you and is {@condition Grappled} by the weapon via you."
+				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make one ranged weapon attack targeting a creature 20 feet away from you. On a hit, you deal damage and the axe gets lodged into your target. You force the target to make a Strength {@variantrule Saving Throw|XPHB}, ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and Attack modifier), or the target is dragged 10 feet closer to you and is {@condition Grappled|XPHB} by the weapon via you."
 			]
 		},
 		{
