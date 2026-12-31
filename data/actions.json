@@ -488,7 +488,7 @@
 		{
 			"name": "Grapple [Unarmed Attack]",
 			"source": "XPHB",
-			"page": "367",
+			"page": 367,
 			"srd52": true,
 			"basicRules2024": true,
 			"time": [
@@ -986,7 +986,7 @@
 		{
 			"name": "Shove [Unarmed Attack]",
 			"source": "XPHB",
-			"page": "377",
+			"page": 377,
 			"srd52": true,
 			"basicRules2024": true,
 			"time": [
