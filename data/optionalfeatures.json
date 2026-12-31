@@ -517,7 +517,7 @@
 			"page": 41,
 			"reprintedAs": [
 				{
-					"uid": "Blind Fighting|XPHB",
+					"uid": "Blindsighted Fighting|XPHB",
 					"tag": "feat"
 				}
 			],
@@ -1230,7 +1230,7 @@
 			],
 			"reprintedAs": [
 				{
-					"uid": "Dueling|XPHB",
+					"uid": "Duelist|XPHB",
 					"tag": "feat"
 				}
 			],
@@ -4918,7 +4918,7 @@
 			"page": 42,
 			"reprintedAs": [
 				{
-					"uid": "Thrown Weapon Fighting|XPHB",
+					"uid": "Hurler|XPHB",
 					"tag": "feat"
 				}
 			],
@@ -5105,7 +5105,7 @@
 			],
 			"reprintedAs": [
 				{
-					"uid": "Two-Weapon Fighting|XPHB",
+					"uid": "Dual Wielding|XPHB",
 					"tag": "feat"
 				}
 			],
@@ -5124,7 +5124,7 @@
 			"page": 42,
 			"reprintedAs": [
 				{
-					"uid": "Unarmed Fighting|XPHB",
+					"uid": "Brawling|XPHB",
 					"tag": "feat"
 				}
 			],

@@ -234,7 +234,7 @@
 				}
 			],
 			"lootTables": [
-				"Armanents - Uncommon|XDMG"
+				"Armaments - Uncommon|XDMG"
 			]
 		},
 		{
@@ -317,7 +317,7 @@
 				}
 			],
 			"lootTables": [
-				"Armanents - Uncommon|XDMG",
+				"Armaments - Uncommon|XDMG",
 				"Relics - Uncommon|XDMG"
 			]
 		},
@@ -865,7 +865,7 @@
 				}
 			],
 			"lootTables": [
-				"Armanents - Rare|XDMG"
+				"Armaments - Rare|XDMG"
 			]
 		},
 		{
@@ -944,7 +944,7 @@
 				}
 			],
 			"lootTables": [
-				"Armanents - Rare|XDMG",
+				"Armaments - Rare|XDMG",
 				"Relics - Rare|XDMG"
 			]
 		},
@@ -1482,7 +1482,7 @@
 				}
 			],
 			"lootTables": [
-				"Armanents - Very Rare|XDMG"
+				"Armaments - Very Rare|XDMG"
 			]
 		},
 		{
@@ -1561,7 +1561,7 @@
 				}
 			],
 			"lootTables": [
-				"Armanents - Very Rare|XDMG",
+				"Armaments - Very Rare|XDMG",
 				"Relics - Very Rare|XDMG"
 			]
 		},
@@ -88851,7 +88851,7 @@
 			],
 			"items": [
 				"Leather Bracers|XPHB",
-				"Leather Bracers|XPHB",
+				"Metal Bracers|XPHB",
 				"Primal Bracers|XPHB"
 			]
 		},
