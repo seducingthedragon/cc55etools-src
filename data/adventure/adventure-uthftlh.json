@@ -1961,7 +1961,7 @@
 				},
 				{
 					"type": "statblock",
-					"name": "Unarmed Strike",
+					"name": "Unarmed Attack",
 					"tag": "variantrule",
 					"source": "XPHB"
 				},

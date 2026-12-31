@@ -5381,7 +5381,7 @@
 					"type": "entries",
 					"name": "Special: Two Forms",
 					"entries": [
-						"This weapon can be wielding in two different forms called {@u Joined} and {@u Split}. When this weapon goes from its Joined form to its Split form, it takes a {@action Free Object Interaction|XPHB|Free Object Action}. When this weapon goes from its Split form to its Joined form, it takes a {@action Bonus Action|XPHB}. Regardless of its form, it always has its {@itemProperty FL|XPHB|Flourish} weapon property and its {@itemMastery Shield|XPHB} mastery form.",
+						"This weapon can be wielding in two different forms called {@u Joined} and {@u Split}. When this weapon goes from its Joined form to its Split form, it takes a {@action Free Object Interaction|XPHB|Free Object Action}. When this weapon goes from its Split form to its Joined form, it takes a {@variantrule Bonus Action|XPHB}. Regardless of its form, it always has its {@itemProperty FL|XPHB|Flourish} weapon property and its {@itemMastery Shield|XPHB} mastery form.",
 						{
 							"type": "list",
 							"style": "list-hang-notitle",

@@ -85,7 +85,7 @@
 				}
 			],
 			"entries": [
-				"When you take the Attack action, you can make one attack roll with a weapon or use one type of {@variantrule Unarmed Attack|XPHB}, such as making a Strike, Grapple, or {@action Shove|XPHB} attack. Additionally, this attack action may be part of a {@action Two-Weapon Fighting|XPHB|Two-Weapon Attack} or a {@action Magic|XPHB} action, dependent on its details.",
+				"When you take the Attack action, you can make one attack roll with a weapon or use one type of {@variantrule Unarmed Attack|XPHB}, such as making a Strike, {@action Grapple [Unarmed Attack]|XPHB|Grapple}, or {@action Shove [Unarmed Attack]|XPHB|Shove} attack. Additionally, this attack action may be part of a {@action Two-Weapon Fighting|XPHB|Two-Weapon Attack} or a {@action Magic|XPHB} action, dependent on its details.",
 				{
 					"type": "entries",
 					"entries": [
