@@ -189,7 +189,7 @@
 				"bonusWeapon": "+1",
 				"recharge": "dawn",
 				"rechargeAmount": "{@dice 1d4 + 1}",
-				"charge": 5,
+				"charges": 5,
 				"entries": [
 					"These weapons are made of a scaly metal that radiates draconic elements. Once you attune to it, the color of the weapon's metal changes to reflect your Dragonborn scales. You gain a {=bonusWeapon} bonus to attack rolls and damage rolls made with this magic weapon and a +1 bonus to your Breath Weapon's save DC.",
 					{
@@ -544,7 +544,7 @@
 				"bonusWeapon": "+2",
 				"recharge": "dawn",
 				"rechargeAmount": "{@dice 1d5 + 1}",
-				"charge": 6,
+				"charges": 6,
 				"entries": [
 					"These weapons are made of a scaly metal that radiates draconic elements. Once you attune to it, the color of the weapon's metal changes to reflect your Dragonborn scales. You gain a {=bonusWeapon} bonus to attack rolls and damage rolls made with this magic weapon and a +2 bonus to your Breath Weapon's save DC.",
 					{
@@ -884,7 +884,7 @@
 				"bonusWeapon": "+3",
 				"recharge": "dawn",
 				"rechargeAmount": "{@dice 1d6 + 1}",
-				"charge": 7,
+				"charges": 7,
 				"entries": [
 					"These weapons are made of a scaly metal that radiates draconic elements. Once you attune to it, the color of the weapon's metal changes to reflect your Dragonborn scales. You gain a {=bonusWeapon} bonus to attack rolls and damage rolls made with this magic weapon and a +3 bonus to your Breath Weapon's save DC.",
 					{

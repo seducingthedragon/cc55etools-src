@@ -470,7 +470,7 @@
 				"ACT2|AU"
 			],
 			"detail1": "1",
-			"bonusAC": "+1",
+			"bonusAc": "+1",
 			"tattoo": true,
 			"wondrous": true,
 			"hasRefs": true,
@@ -1096,7 +1096,7 @@
 				"ACT2|AU"
 			],
 			"detail1": "2",
-			"bonusAC": "+2",
+			"bonusAc": "+2",
 			"tattoo": true,
 			"wondrous": true,
 			"hasRefs": true,
@@ -1709,7 +1709,7 @@
 				"ACT2|AU"
 			],
 			"detail1": "3",
-			"bonusAC": "+3",
+			"bonusAc": "+3",
 			"tattoo": true,
 			"wondrous": true,
 			"hasRefs": true,
@@ -1872,7 +1872,7 @@
 				"ACT2|AU"
 			],
 			"detail1": "4",
-			"bonusAC": "+4",
+			"bonusAc": "+4",
 			"tattoo": true,
 			"wondrous": true,
 			"hasRefs": true,
@@ -1908,7 +1908,7 @@
 				"ACT2|AU"
 			],
 			"detail1": "5",
-			"bonusAC": "+5",
+			"bonusAc": "+5",
 			"tattoo": true,
 			"wondrous": true,
 			"hasRefs": true,
@@ -1944,7 +1944,7 @@
 				"ACT2|AU"
 			],
 			"detail1": "6",
-			"bonusAC": "+6",
+			"bonusAc": "+6",
 			"tattoo": true,
 			"wondrous": true,
 			"hasRefs": true,
@@ -1980,7 +1980,7 @@
 				"ACT2|AU"
 			],
 			"detail1": "7",
-			"bonusAC": "+7",
+			"bonusAc": "+7",
 			"tattoo": true,
 			"wondrous": true,
 			"hasRefs": true,
@@ -44881,7 +44881,7 @@
 			"wondrous": true,
 			"recharge": "special",
 			"rechargeAmount": 1,
-			"charge": 1,
+			"charges": 1,
 			"entries": [
 				"While holding this brass handbell, you can take a {@action Magic|XPHB} action to ring it and summon a {@creature Terran Magen|NF} (see appendix B). The magen appears in an unoccupied space you choose within 30 feet of yourself, understands your languages, obeys your commands, and takes its turn immediately after you on your {@variantrule Initiative|XPHB} count. The magen disappears after 1 hour, when it dies, or when you dismiss it as a {@variantrule Bonus Action|XPHB}.",
 				"The bell can't be used this way again for {@dice 1d6} days.",
@@ -58115,7 +58115,7 @@
 			"wondrous": true,
 			"recharge": "dawn",
 			"rechargeAmount": 1,
-			"charge": 1,
+			"charges": 1,
 			"entries": [
 				"This quill is made with a black feather from a crow or raven. When you place a piece of {@item Parchment|XPHB} over a gravestone or a corpse, you can use a {@action Magic|XPHB|Magic Action} to speak its command word, casting {@spell Speak with Dead|XPHB}. When you cast this spell in this way, the spell is altered in the following ways.",
 				{
