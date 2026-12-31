@@ -3480,12 +3480,18 @@
 			],
 			"toolProficiencies": [
 				{
-					"playing cards": true
+					"playing card set": true
 				}
 			],
 			"additionalSpells": [
 				{
-					"ability": "inherit",
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
 					"known": {
 						"_": [
 							"prestidigitation|xphb#c"
@@ -3500,7 +3506,7 @@
 					"name": "Card Tricks",
 					"entries": [
 						"You gain {@variantrule Proficiency|XPHB} with the {@item Playing Cards|XPHB} gaming set if you don't already have it. The {@item Playing Cards|XPHB}, or any other deck of cards, can be used as your {@variantrule Spellcasting Focus|XPHB}.",
-						"Additionally, you learn the {@spell Prestidigitation} cantrip and can use it to create illusions that duplicate the effects of stage magic. When you use {@spell Prestidigitation} in this way, you can conceal the verbal and somatic components of the spell as ordinary conversation and card handling."
+						"Additionally, you learn the {@spell Prestidigitation} cantrip and can use it to create illusions that duplicate the effects of stage magic. When you use {@spell Prestidigitation} in this way, you can conceal the verbal and somatic components of the spell as ordinary conversation and card handling. The spellcasting ability for this spell is Intelligence, Wisdom, or Charisma (your choice)."
 					]
 				},
 				{
@@ -11163,7 +11169,13 @@
 			],
 			"additionalSpells": [
 				{
-					"ability": "inherit",
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
 					"known": {
 						"_": [
 							"sorcerous burst|xphb#c"
@@ -11175,7 +11187,7 @@
 				{
 					"name": "Metamagic",
 					"featureType": [
-						"MM|XPHB"
+						"MM"
 					],
 					"progression": {
 						"*": 1
@@ -12695,17 +12707,10 @@
 					"level": 4,
 					"proficiency": [
 						{
-							"weapon": "Dual Scimitar"
+							"weapon": "martial"
 						}
-					]
-				},
-				{
-					"level": 4,
-					"proficiency": [
-						{
-							"weapon": "Multi-Saber"
-						}
-					]
+					],
+					"note": "plus proficiency in the Dual Scimitar and/or the Multi-Saber."
 				}
 			],
 			"ability": [
