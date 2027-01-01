@@ -3200,7 +3200,7 @@
 					]
 				}
 			],
-			"additionalSpells": {
+			"attachedSpells": {
 				"daily": {
 					"1e": [
 						"alter self|xphb"
@@ -8421,7 +8421,7 @@
 					]
 				}
 			],
-			"additionalSpells": {
+			"attachedSpells": {
 				"will": [
 					"light|xphb"
 				]
@@ -9369,7 +9369,7 @@
 			"scfType": "arcane",
 			"rarity": "very rare",
 			"reqAttune": true,
-			"focus": "arcane",
+			"focus": true,
 			"entries": [
 				"The Blast Scepter can be used as an arcane focus.",
 				"Whoever is attuned to the Blast Scepter gains resistance to fire and lightning damage and can, as an action, use it to cast {@spell thunderwave} as a 4th-level spell (save {@dc 16}) without expending a spell slot."
@@ -10182,7 +10182,7 @@
 					]
 				}
 			],
-			"additionalSpells": {
+			"attachedSpells": {
 				"rest": {
 					"1e": [
 						"shield|xphb"
@@ -25438,7 +25438,7 @@
 						{
 							"type": "table",
 							"caption": "Elemental Ink Type and their Aura",
-							"colLables": [
+							"colLabels": [
 								"Type of Ink",
 								"Aura"
 							],
@@ -28738,7 +28738,7 @@
 					]
 				}
 			],
-			"attachedSpell": {
+			"attachedSpells": {
 				"daily": {
 					"1e": [
 						"find familiar|xphb"
@@ -29490,7 +29490,7 @@
 			],
 			"modifySpeed": {
 				"bonus": {
-					"*": "5"
+					"*": 5
 				}
 			},
 			"resist": [
@@ -31381,7 +31381,7 @@
 			],
 			"modifySpeed": {
 				"static": {
-					"fly": "60"
+					"fly": 60
 				}
 			},
 			"resist": [
@@ -33107,7 +33107,7 @@
 					]
 				}
 			],
-			"additionalSpells": {
+			"attachedSpells": {
 				"other": [
 					"sleep|xphb"
 				]
@@ -38559,7 +38559,7 @@
 			],
 			"modifySpeed": {
 				"bonus": {
-					"*": "5"
+					"*": 5
 				},
 				"equal": {
 					"climb": "walk"
@@ -47174,7 +47174,8 @@
 			],
 			"wondrous": true,
 			"weight": 8,
-			"focus": "arcane",
+			"scfType": "arcane",
+			"focus": true,
 			"entries": [
 				"Innovation is a dangerous pursuit, at least the way the mages of the Izzet League engage in it. As protection against the risk of an experiment going awry, they have developed a device to help channel and control their magic. This apparatus is a collection of leather straps, flexible tubing, glass cylinders, and plates, bracers, and fittings made from a magic-infused metal alloy called mizzium, all assembled into a harness. The item weighs 8 pounds.",
 				"While you are wearing the mizzium apparatus, you can use it as an arcane focus. In addition, you can attempt to cast a spell that you do not know or have prepared. The spell you choose must be on your class's spell list and of a level for which you have a spell slot, and you must provide the spell's components.",
@@ -48852,7 +48853,7 @@
 			"rechargeAmount": 1,
 			"charges": 1,
 			"detail1": "topaz",
-			"deetail2": "{@creature Mammoth|XMM}",
+			"detail2": "{@creature Mammoth|XMM}",
 			"reqAttune": "by a Spellcaster",
 			"reqAttuneTags": [
 				{
@@ -50419,7 +50420,8 @@
 			"reqAttune": true,
 			"wondrous": true,
 			"type": "SCF|XPHB",
-			"focus": "arcane",
+			"scfType": "arcane",
+			"focus": true,
 			"entries": [
 				"This glass orb is a useful defense against meddlesome mages and magic-wielding spies.",
 				{
@@ -56647,6 +56649,26 @@
 			]
 		},
 		{
+			"name": "Primal Bracers",
+			"group": [
+				"Bracers"
+			],
+			"source": "XPHB",
+			"page": 219,
+			"srd52": true,
+			"type": "AP|XPHB",
+			"typeAlt": "SCF|XPHB",
+			"focus": [
+				"Ranger"
+			],
+			"rarity": "none",
+			"weight": 0.5,
+			"value": 500,
+			"entries": [
+				"Primal Bracers are Archery Bracers that can be used as a {@variantrule Spellcasting Focus|XPHB} for {@class Ranger|XPHB|Rangers}. There are various runes stitched into them, in order to allow them to be used as a {@variantrule Spellcasting Focus|XPHB} and more are added after a Ranger joins their conclave."
+			]
+		},
+		{
 			"name": "Prismari Primer",
 			"source": "SCC",
 			"page": 39,
@@ -62188,7 +62210,8 @@
 			"wondrous": true,
 			"bonusSpellAttack": "+1",
 			"bonusSpellSaveDc": "+1",
-			"focus": "arcane",
+			"scfType": "arcane",
+			"focus": true,
 			"entries": [
 				"Mysterious symbols decorate this deep-red robe. You gain the following benefits while wearing the robe.",
 				{
@@ -82860,11 +82883,6 @@
 			"property": [
 				"EMT2|AU"
 			],
-			"modifySpeed": {
-				"bonus": {
-					"*": "-5"
-				}
-			},
 			"resist": [
 				"bludgeoning",
 				"fire"
@@ -86003,7 +86021,7 @@
 			],
 			"modifySpeed": {
 				"static": {
-					"swim": "40"
+					"swim": 40
 				}
 			},
 			"resist": [
@@ -88233,7 +88251,7 @@
 			"type": "SCF|XPHB",
 			"scfType": "arcane",
 			"rarity": "none",
-			"focus": "arcane",
+			"focus": true,
 			"items": [
 				"Crystal|XPHB",
 				"Orb|XPHB",
@@ -89415,7 +89433,7 @@
 			"type": "SCF|XPHB",
 			"scfType": "druid",
 			"rarity": "none",
-			"focus": "druid",
+			"focus": true,
 			"items": [
 				"Ritual Sickle|XPHB",
 				"Sprig of mistletoe|XPHB",
@@ -91339,8 +91357,8 @@
 			"source": "XDMG",
 			"page": 278,
 			"baseItem": "sickle|XPHB",
-			"type": "M|XDMG",
-			"typeAlt": "GV|XDMG",
+			"type": "GV|XDMG",
+			"typeAlt": "M|XPHB",
 			"rarity": "varies",
 			"reqAttune": "by a druid",
 			"reqAttuneTags": [

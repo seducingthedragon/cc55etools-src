@@ -3383,7 +3383,7 @@
 				"source": "XDMG",
 				"page": 264,
 				"basicRules2024": true,
-				"resistance": [
+				"resist": [
 					"bludgeoning",
 					"piercing",
 					"slashing"
@@ -4104,10 +4104,6 @@
 		{
 			"name": "Energy Bow",
 			"type": "GV|XDMG",
-			"typeAlt": "R|XPHB",
-			"property": [
-				"AP|XDMG"
-			],
 			"requires": [
 				{
 					"bow": true
@@ -4118,6 +4114,10 @@
 				"source": "XDMG",
 				"page": 257,
 				"srd52": true,
+				"typeAlt": "R|XPHB",
+				"propertyAdd": [
+					"AP|XDMG"
+				],
 				"basicRules2024": true,
 				"otherSources": [
 					{
@@ -4836,7 +4836,6 @@
 		{
 			"name": "Executioner's Axe",
 			"type": "GV|XDMG",
-			"typeAlt": "M|XPHB",
 			"requires": [
 				{
 					"axe": true
@@ -4851,6 +4850,7 @@
 				"source": "XDMG",
 				"page": 259,
 				"rarity": "very rare",
+				"typeAlt": "M|XPHB",
 				"bonusWeapon": "+1",
 				"entries": [
 					"You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.",

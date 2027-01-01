@@ -782,7 +782,7 @@
 			"page": 215,
 			"edition": "one",
 			"type": "M|XPHB",
-			"typeAlt": "COrc",
+			"typeAlt": "COrc|XPHB",
 			"rarity": "none",
 			"weight": 4,
 			"value": 2500,
@@ -1970,7 +1970,7 @@
 			"name": "Composite Bow",
 			"source": "XPHB",
 			"page": 215,
-			"ediiton": "one",
+			"edition": "one",
 			"type": "R|XPHB",
 			"rarity": "none",
 			"weight": 8,
@@ -6202,27 +6202,6 @@
 			]
 		},
 		{
-			"name": "Primal Bracers",
-			"group": [
-				"Bracers"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"srd52": true,
-			"edition": "one",
-			"type": "AP|XPHB",
-			"typeAlt": "SCF|XPHB",
-			"focus": [
-				"Ranger"
-			],
-			"rarity": "none",
-			"weight": 0.5,
-			"value": 500,
-			"entries": [
-				"Primal Bracers are Archery Bracers that can be used as a {@variantrule Spellcasting Focus|XPHB} for {@class Ranger|XPHB|Rangers}. There are various runes stitched into them, in order to allow them to be used as a {@variantrule Spellcasting Focus|XPHB} and more are added after a Ranger joins their conclave."
-			]
-		},
-		{
 			"name": "Primeval Helm",
 			"group": [
 				"Helms"
@@ -6769,7 +6748,7 @@
 			"weight": 50,
 			"value": 50000,
 			"ac": 15,
-			"strength": 13,
+			"strength": "13",
 			"dexterityMax": 3,
 			"armor": true,
 			"stealth": true,
