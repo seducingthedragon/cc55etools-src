@@ -493,7 +493,7 @@
 			"migrationVersion": 3
 		},
 		{
-			"name": "Blind Fighting",
+			"name": "Blindsighted Fighting",
 			"source": "XPHB",
 			"effects": [
 				{
@@ -1098,6 +1098,103 @@
 			"migrationVersion": 3
 		},
 		{
+			"name": "Brawling",
+			"source": "XPHB",
+			"activities": [
+				{
+					"name": "Unarmed Strike (Weapon in Hand)",
+					"type": "attack",
+					"activation": {
+						"type": "action"
+					},
+					"target": {
+						"affects": {
+							"count": "1",
+							"type": "creature"
+						}
+					},
+					"attack": {
+						"type": {
+							"value": "melee",
+							"classification": "unarmed"
+						}
+					},
+					"damage": {
+						"includeBase": true,
+						"parts": [
+							{
+								"number": 1,
+								"denomination": 6,
+								"bonus": "@abilities.str.mod",
+								"types": [
+									"bludgeoning"
+								]
+							}
+						]
+					}
+				},
+				{
+					"name": "Unarmed Strike (Empty Hand)",
+					"type": "attack",
+					"activation": {
+						"type": "action"
+					},
+					"target": {
+						"affects": {
+							"count": "1",
+							"type": "creature"
+						}
+					},
+					"attack": {
+						"type": {
+							"value": "melee",
+							"classification": "unarmed"
+						}
+					},
+					"damage": {
+						"includeBase": true,
+						"parts": [
+							{
+								"number": 1,
+								"denomination": 8,
+								"bonus": "@abilities.str.mod",
+								"types": [
+									"bludgeoning"
+								]
+							}
+						]
+					}
+				},
+				{
+					"name": "Grappled Damage",
+					"type": "damage",
+					"activation": {
+						"type": "",
+						"condition": "At the start of each of your turns"
+					},
+					"target": {
+						"affects": {
+							"count": "1",
+							"type": "creature",
+							"special": "Grappled by you"
+						}
+					},
+					"damage": {
+						"parts": [
+							{
+								"number": 1,
+								"denomination": 4,
+								"types": [
+									"bludgeoning"
+								]
+							}
+						]
+					}
+				}
+			],
+			"migrationVersion": 3
+		},
+		{
 			"name": "Charger",
 			"source": "XPHB",
 			"activities": [
@@ -1399,7 +1496,7 @@
 			"migrationVersion": 3
 		},
 		{
-			"name": "Dueling",
+			"name": "Duelist",
 			"source": "XPHB",
 			"effects": [
 				{
@@ -4586,103 +4683,6 @@
 							"mode": "ADD"
 						}
 					]
-				}
-			],
-			"migrationVersion": 3
-		},
-		{
-			"name": "Unarmed Fighting",
-			"source": "XPHB",
-			"activities": [
-				{
-					"name": "Unarmed Strike (Weapon in Hand)",
-					"type": "attack",
-					"activation": {
-						"type": "action"
-					},
-					"target": {
-						"affects": {
-							"count": "1",
-							"type": "creature"
-						}
-					},
-					"attack": {
-						"type": {
-							"value": "melee",
-							"classification": "unarmed"
-						}
-					},
-					"damage": {
-						"includeBase": true,
-						"parts": [
-							{
-								"number": 1,
-								"denomination": 6,
-								"bonus": "@abilities.str.mod",
-								"types": [
-									"bludgeoning"
-								]
-							}
-						]
-					}
-				},
-				{
-					"name": "Unarmed Strike (Empty Hand)",
-					"type": "attack",
-					"activation": {
-						"type": "action"
-					},
-					"target": {
-						"affects": {
-							"count": "1",
-							"type": "creature"
-						}
-					},
-					"attack": {
-						"type": {
-							"value": "melee",
-							"classification": "unarmed"
-						}
-					},
-					"damage": {
-						"includeBase": true,
-						"parts": [
-							{
-								"number": 1,
-								"denomination": 8,
-								"bonus": "@abilities.str.mod",
-								"types": [
-									"bludgeoning"
-								]
-							}
-						]
-					}
-				},
-				{
-					"name": "Grappled Damage",
-					"type": "damage",
-					"activation": {
-						"type": "",
-						"condition": "At the start of each of your turns"
-					},
-					"target": {
-						"affects": {
-							"count": "1",
-							"type": "creature",
-							"special": "Grappled by you"
-						}
-					},
-					"damage": {
-						"parts": [
-							{
-								"number": 1,
-								"denomination": 4,
-								"types": [
-									"bludgeoning"
-								]
-							}
-						]
-					}
 				}
 			],
 			"migrationVersion": 3
